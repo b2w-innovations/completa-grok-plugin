@@ -1,0 +1,13 @@
+{
+  "name": "completa",
+  "version": "1.0.0",
+  "description": "Build, change, deploy and monitor business apps for your team with Completa, from Grok.",
+  "author": {
+    "name": "B2Wise",
+    "url": "https://completa.studio"
+  },
+  "homepage": "https://app.completa.studio/mcp",
+  "repository": "https://github.com/b2w-innovations/completa-grok-plugin",
+  "license": "MIT",
+  "keywords": ["completa", "completa app", "completa studio"]
+}

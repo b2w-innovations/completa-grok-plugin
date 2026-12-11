@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "completa": {
+      "type": "http",
+      "url": "https://mcp.completa.studio/mcp"
+    }
+  }
+}
